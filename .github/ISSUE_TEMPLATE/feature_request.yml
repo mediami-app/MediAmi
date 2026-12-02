@@ -30,6 +30,7 @@ body:
         - Sonarr
         - Lidarr
         - SABnzbd
+        - NZBGet
         - Overseerr
         - Jellyseerr
         - Another service I use

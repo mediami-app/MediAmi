@@ -17,7 +17,7 @@ advisory can be published with credit to you, if you want it.
 
 In scope: the MediAmi app for Mac, iPad and Apple TV, and how it stores and sends your credentials.
 
-Out of scope: vulnerabilities in Radarr, Sonarr, Lidarr, SABnzbd, Overseerr or Jellyseerr
+Out of scope: vulnerabilities in Radarr, Sonarr, Lidarr, SABnzbd, NZBGet, Overseerr or Jellyseerr
 themselves (report those to their own projects), and problems that need physical access to an
 unlocked device.
 

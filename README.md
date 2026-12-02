@@ -40,7 +40,7 @@ Connect your own servers and manage them from one place, with the look and speed
 - **One dashboard.** A customizable grid of widgets: what is downloading, what is coming up,
   storage, health and more, per connection or all together.
 - **Activity.** Queue, calendar, history and wanted across every connection, with downloads and
-  their speed in one view (SABnzbd included).
+  their speed in one view (SABnzbd and NZBGet included).
 - **Requests.** Browse, request and follow requests from Overseerr or Jellyseerr.
 - **Monitoring.** See who is watching right now and how your server is playing it, with viewing
   statistics, in a dashboard you arrange (Tautulli).
@@ -53,7 +53,7 @@ Connect your own servers and manage them from one place, with the look and speed
 ## Requirements
 
 - A Mac (macOS 26), an iPad (iPadOS 26) or an Apple TV (tvOS 26).
-- Your own Radarr, Sonarr, Lidarr, Prowlarr, SABnzbd, Overseerr/Jellyseerr or Tautulli server, reachable from
+- Your own Radarr, Sonarr, Lidarr, Prowlarr, SABnzbd, NZBGet, Overseerr/Jellyseerr or Tautulli server, reachable from
   the device, and its API key.
 
 ## Status
@@ -110,7 +110,7 @@ screenshot. If a log contains them, remove them first. More in [CONTRIBUTING.md]
 ## Not affiliated
 
 MediAmi is an independent app. It is not affiliated with or endorsed by Radarr, Sonarr, Lidarr,
-Prowlarr, SABnzbd, Overseerr, Jellyseerr or Tautulli. It does not provide, host or download any media: it only talks to
+Prowlarr, SABnzbd, NZBGet, Overseerr, Jellyseerr or Tautulli. It does not provide, host or download any media: it only talks to
 the servers you run. All product names belong to their owners and are used here only to say what
 MediAmi connects to.
 
