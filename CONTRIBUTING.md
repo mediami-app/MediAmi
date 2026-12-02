@@ -18,8 +18,8 @@ edit the post right away and rotate the key in your service's settings.
 
 Use the **Bug report** form. The more of these you give, the faster it can be fixed:
 
-- MediAmi version (Settings → About) and whether it is the Mac or iPad app
-- macOS or iPadOS version
+- MediAmi version (Settings → About) and whether it is the Mac, iPad or Apple TV app
+- macOS, iPadOS or tvOS version
 - Which service is involved (Radarr, Sonarr, Lidarr, SABnzbd, Overseerr/Jellyseerr) and its version
 - Steps to reproduce, what you expected and what happened
 - Whether it also happens in Demo Mode

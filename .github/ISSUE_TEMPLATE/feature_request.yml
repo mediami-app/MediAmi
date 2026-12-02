@@ -43,7 +43,8 @@ body:
       options:
         - Mac
         - iPad
-        - Both
+        - Apple TV
+        - More than one
   - type: textarea
     id: alternatives
     attributes:

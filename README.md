@@ -4,13 +4,14 @@
 
 # MediAmi
 
-**A native Mac and iPad app for the media services you run yourself.**<br>
+**A native Mac, iPad and Apple TV app for the media services you run yourself.**<br>
 Connect your own servers and manage them from one place, with the look and speed of a built-in app.
 
 [![Status](https://img.shields.io/badge/status-public%20beta-orange?logo=apple&logoColor=white)](https://testflight.apple.com/join/fptM7mKv)
 [![Latest release](https://img.shields.io/github/v/release/mediami-app/MediAmi?label=release&color=blue)](../../releases)
 ![macOS 26](https://img.shields.io/badge/macOS-26-lightgrey?logo=apple&logoColor=white)
 ![iPadOS 26](https://img.shields.io/badge/iPadOS-26-lightgrey?logo=apple&logoColor=white)
+![tvOS 26](https://img.shields.io/badge/tvOS-26-lightgrey?logo=apple&logoColor=white)
 ![Price](https://img.shields.io/badge/price-100%25%20free-brightgreen)
 ![Privacy](https://img.shields.io/badge/privacy-no%20account%20%C2%B7%20no%20tracking-success)
 
@@ -34,6 +35,8 @@ Connect your own servers and manage them from one place, with the look and speed
   missing, change monitoring and run searches (Radarr, Sonarr, Lidarr).
 - **Indexers.** See which of your indexers work, test, add and edit them, search across all of them,
   read their statistics and keep your apps in sync (Prowlarr).
+- **On the big screen.** The Apple TV app has Radarr, Sonarr and Lidarr: libraries, details, search,
+  Activity, Collections and settings with the remote. Pair it with your iPad or Mac, or type the address.
 - **One dashboard.** A customizable grid of widgets: what is downloading, what is coming up,
   storage, health and more, per connection or all together.
 - **Activity.** Queue, calendar, history and wanted across every connection, with downloads and
@@ -49,13 +52,13 @@ Connect your own servers and manage them from one place, with the look and speed
 
 ## Requirements
 
-- A Mac (macOS 26) or an iPad (iPadOS 26).
+- A Mac (macOS 26), an iPad (iPadOS 26) or an Apple TV (tvOS 26).
 - Your own Radarr, Sonarr, Lidarr, Prowlarr, SABnzbd, Overseerr/Jellyseerr or Tautulli server, reachable from
   the device, and its API key.
 
 ## Status
 
-MediAmi is in **public beta** on TestFlight, for Mac (macOS 26) and iPad (iPadOS 26), and it is not on
+MediAmi is in **public beta** on TestFlight, for Mac (macOS 26), iPad (iPadOS 26) and Apple TV (tvOS 26), and it is not on
 the App Store yet. **[Join the beta](https://testflight.apple.com/join/fptM7mKv)** (it needs Apple's free
 TestFlight app). It is free, with every feature, and Demo Mode works without a server. Follow this
 repository (**Watch → Custom → Releases**) to hear about new versions.
@@ -73,7 +76,7 @@ us to get a Claude Code certification, and I decided to do it properly: I spent 
 studying and applied everything I learned, best practices included, to a real project. That project
 became MediAmi.
 
-It is for the Mac and iPad, not the iPhone, on purpose. There are already plenty of iPhone apps for
+It is for the Mac, iPad and Apple TV, not the iPhone, on purpose. There are already plenty of iPhone apps for
 this, and I manage my libraries in the Radarr, Sonarr and Lidarr web interfaces on a big screen. I am a
 visual person, and on a phone I cannot see what I am doing clearly.
 
