@@ -24,13 +24,14 @@ body:
       options:
         - Mac
         - iPad
-        - Both
+        - Apple TV
+        - More than one
     validations:
       required: true
   - type: input
     id: os
     attributes:
-      label: macOS or iPadOS version
+      label: macOS, iPadOS or tvOS version
       placeholder: "macOS 26.1"
     validations:
       required: true
