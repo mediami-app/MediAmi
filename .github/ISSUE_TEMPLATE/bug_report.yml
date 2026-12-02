@@ -44,6 +44,7 @@ body:
         - Sonarr
         - Lidarr
         - SABnzbd
+        - NZBGet
         - Overseerr
         - Jellyseerr
         - None / the app in general

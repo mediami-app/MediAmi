@@ -20,7 +20,7 @@ Use the **Bug report** form. The more of these you give, the faster it can be fi
 
 - MediAmi version (Settings → About) and whether it is the Mac, iPad or Apple TV app
 - macOS, iPadOS or tvOS version
-- Which service is involved (Radarr, Sonarr, Lidarr, SABnzbd, Overseerr/Jellyseerr) and its version
+- Which service is involved (Radarr, Sonarr, Lidarr, SABnzbd, NZBGet, Overseerr/Jellyseerr) and its version
 - Steps to reproduce, what you expected and what happened
 - Whether it also happens in Demo Mode
 
