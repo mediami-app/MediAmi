@@ -17,10 +17,14 @@ or play.
 If you turn on download notifications, they are generated on your device from what your server
 reports; no notification service of ours is involved.
 
+On Apple TV you can pair the app with MediAmi on your own iPad or Mac. The server address and API
+key travel only between your own devices, over your local network, encrypted, and are not sent
+anywhere else.
+
 ## Questions
 
 Open a thread in [Discussions](https://github.com/mediami-app/MediAmi/discussions). Please do not
 post API keys, server addresses or IP addresses there. For security problems see
 [SECURITY.md](SECURITY.md).
 
-Last updated: 2026-11-15.
+Last updated: 2026-12-01.
